@@ -1,0 +1,425 @@
+
+.shuttle-page {
+  padding: 25px 0 45px;
+}
+
+.shuttle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.shuttle-eyebrow {
+  color: #5275ce;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.shuttle-header h1 {
+  font-size: 29px;
+  color: #18243a;
+  margin: 9px 0;
+}
+
+.shuttle-header p {
+  color: #8490a4;
+  font-size: 14px;
+  margin: 0;
+}
+
+.shuttle-demo-label {
+  background: #fff3d9;
+  color: #a36b12;
+  padding: 9px 13px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.shuttle-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.shuttle-stat {
+  background: white;
+  border: 1px solid #e9edf4;
+  border-radius: 13px;
+  padding: 20px;
+}
+
+.shuttle-stat span {
+  color: #8490a4;
+  font-size: 12px;
+}
+
+.shuttle-stat strong {
+  display: block;
+  color: #253e70;
+  font-size: 27px;
+  margin-top: 9px;
+}
+
+.shuttle-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.shuttle-list-panel,
+.shuttle-details-panel {
+  background: white;
+  border: 1px solid #e9edf4;
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.shuttle-section-title h2,
+.shuttle-detail-heading h2 {
+  color: #25334c;
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.shuttle-section-title p,
+.shuttle-detail-heading p {
+  color: #8490a4;
+  font-size: 12px;
+  margin: 0;
+}
+
+.shuttle-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.shuttle-filters input,
+.shuttle-filters select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dfe5ef;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  color: #34415a;
+  font-size: 12px;
+}
+
+.shuttle-filters input:focus,
+.shuttle-filters select:focus {
+  border-color: #5275ce;
+}
+
+.shuttle-bus-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.shuttle-bus-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: #fafbfe;
+  border: 1px solid #edf0f5;
+  border-radius: 11px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s;
+  font-family: inherit;
+}
+
+.shuttle-bus-card:hover,
+.shuttle-bus-card.selected {
+  background: #f0f4ff;
+  border-color: #91a9ed;
+}
+
+.shuttle-bus-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 10px;
+  background: #e6edff;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.shuttle-bus-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.shuttle-bus-info strong,
+.shuttle-bus-info span {
+  display: block;
+}
+
+.shuttle-bus-info strong {
+  color: #25334c;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.shuttle-bus-info span {
+  color: #8490a4;
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+.shuttle-bus-info .shuttle-bus-seats {
+  color: #16834e;
+  font-weight: 700;
+}
+
+.shuttle-status {
+  font-size: 9px;
+  font-weight: 700;
+  padding: 6px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.shuttle-running {
+  background: #e2f7ec;
+  color: #16834e;
+}
+
+.shuttle-full {
+  background: #ffe8e8;
+  color: #c13d3d;
+}
+
+.shuttle-detail-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.shuttle-large-icon {
+  width: 53px;
+  height: 53px;
+  border-radius: 13px;
+  background: #e6edff;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+}
+
+.shuttle-trip-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.shuttle-trip-info div {
+  background: #f5f7fb;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.shuttle-trip-info span,
+.shuttle-trip-info strong {
+  display: block;
+}
+
+.shuttle-trip-info span {
+  color: #8490a4;
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.shuttle-trip-info strong {
+  color: #253e70;
+  font-size: 17px;
+}
+
+.shuttle-map {
+  background: #f5f7fb;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.shuttle-map-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.shuttle-map-top strong {
+  font-size: 13px;
+  color: #25334c;
+}
+
+.shuttle-map-top span {
+  font-size: 10px;
+  color: #8490a4;
+}
+
+.shuttle-route-line {
+  margin-left: 7px;
+  border-left: 2px dashed #9db0e1;
+  padding-left: 21px;
+}
+
+.shuttle-stop {
+  position: relative;
+  min-height: 42px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.shuttle-stop-dot {
+  position: absolute;
+  left: -27px;
+  top: 2px;
+  width: 11px;
+  height: 11px;
+  background: white;
+  border: 3px solid #7f9be1;
+  border-radius: 50%;
+}
+
+.shuttle-stop-dot.start {
+  background: #4169ce;
+  border-color: #4169ce;
+}
+
+.shuttle-stop span {
+  color: #596780;
+  font-size: 12px;
+}
+
+.shuttle-seat-section {
+  margin-top: 23px;
+}
+
+.shuttle-seat-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 11px;
+}
+
+.shuttle-seat-heading strong {
+  color: #25334c;
+  font-size: 13px;
+}
+
+.shuttle-seat-heading span {
+  color: #5275ce;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.shuttle-seat-bar {
+  height: 8px;
+  background: #edf0f5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.shuttle-seat-progress {
+  height: 100%;
+  background: #5275ce;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+.shuttle-seat-section p {
+  color: #8490a4;
+  font-size: 11px;
+  margin-top: 9px;
+}
+
+.shuttle-driver {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #edf0f5;
+}
+
+.shuttle-driver-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #edf1fa;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+}
+
+.shuttle-driver span,
+.shuttle-driver strong {
+  display: block;
+}
+
+.shuttle-driver span {
+  font-size: 10px;
+  color: #8490a4;
+  margin-bottom: 4px;
+}
+
+.shuttle-driver strong {
+  color: #25334c;
+  font-size: 13px;
+}
+
+.shuttle-empty {
+  text-align: center;
+  padding: 30px 10px;
+  color: #8490a4;
+  font-size: 13px;
+}
+
+.shuttle-empty span {
+  font-size: 28px;
+}
+
+.shuttle-disclaimer {
+  color: #929caf;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 18px;
+}
+
+@media (max-width: 1000px) {
+  .shuttle-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .shuttle-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .shuttle-header h1 {
+    font-size: 23px;
+  }
+
+  .shuttle-list-panel,
+  .shuttle-details-panel {
+    padding: 15px;
+  }
+
+  .shuttle-trip-info {
+    grid-template-columns: 1fr 1fr;
+  }
+}
